@@ -2,7 +2,6 @@
 
 Команда:
 
-```bash
 git show --no-patch --pretty=oneline aefea
 
 
