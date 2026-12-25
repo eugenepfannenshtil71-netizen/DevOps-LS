@@ -12,3 +12,4 @@ there is my first commit from Ubuntu CLI
 - файлы конфигурации CLI (`.terraformrc`, `terraform.rc`);
 - crash-логи (`crash.log`, `crash.*.log`)
 ## Ветка fix — исправление ошибки
+Изменение 1: выполнено через визуальный редактор
