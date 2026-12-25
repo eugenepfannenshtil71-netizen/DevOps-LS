@@ -11,3 +11,4 @@ there is my first commit from Ubuntu CLI
 - override-файлы (`override.tf`, `*_override.tf`) — локальные переопределения;
 - файлы конфигурации CLI (`.terraformrc`, `terraform.rc`);
 - crash-логи (`crash.log`, `crash.*.log`)
+## Ветка fix — исправление ошибки
